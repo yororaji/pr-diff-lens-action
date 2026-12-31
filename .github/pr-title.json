@@ -1,0 +1,5 @@
+{
+  "types": ["build", "chore", "ci", "docs", "feat", "fix", "perf", "refactor", "revert", "style", "test"],
+  "require-scope": false,
+  "max-length": 9007199254740991
+}
