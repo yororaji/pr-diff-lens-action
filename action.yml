@@ -1,6 +1,6 @@
 name: PR Diff Lens
 description: Publish grouped pull request change statistics as a comment or in the PR body.
-author: y-writings
+author: yororaji
 inputs:
   github-token:
     description: Token used to read the pull request and update the configured output destination.
